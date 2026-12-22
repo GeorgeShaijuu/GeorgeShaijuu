@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+<rect width="640" height="320" rx="18" fill="url(#bg)"/>
+<rect x="0" y="0" width="640" height="6" rx="3" fill="#f472b6"/>
+<text x="36" y="58" font-family="Segoe UI, Ubuntu, sans-serif" font-size="34" font-weight="700" fill="#f0f6fc">Featured Work</text>
+<text x="36" y="92" font-family="Segoe UI, Ubuntu, sans-serif" font-size="19" fill="#8b949e">Products, platforms and research</text>
+<circle cx="48" cy="134" r="7" fill="#facc15"/>
+<text x="70" y="140" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">No Cap Delivery — supply-chain control tower</text>
+<text x="604" y="140" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Winner</text>
+<circle cx="48" cy="168" r="7" fill="#38bdf8"/>
+<text x="70" y="174" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">YuYi Travel Hub / Travel Yuga</text>
+<text x="604" y="174" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Building</text>
+<circle cx="48" cy="202" r="7" fill="#34d399"/>
+<text x="70" y="208" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">Khaadify</text>
+<text x="604" y="208" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Building</text>
+<circle cx="48" cy="236" r="7" fill="#a78bfa"/>
+<text x="70" y="242" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">SyncShelf · RollCall · bunk_me</text>
+<text x="604" y="242" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Shipped</text>
+<circle cx="48" cy="270" r="7" fill="#f472b6"/>
+<text x="70" y="276" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">AI security research — Springer chapter</text>
+<text x="604" y="276" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">2026</text>
+</svg>

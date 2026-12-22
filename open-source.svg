@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="354" viewBox="0 0 640 354" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+<rect width="640" height="354" rx="18" fill="url(#bg)"/>
+<rect x="0" y="0" width="640" height="6" rx="3" fill="#34d399"/>
+<text x="36" y="58" font-family="Segoe UI, Ubuntu, sans-serif" font-size="34" font-weight="700" fill="#f0f6fc">Open Source</text>
+<text x="36" y="92" font-family="Segoe UI, Ubuntu, sans-serif" font-size="19" fill="#8b949e">Merged upstream · more in review</text>
+<circle cx="48" cy="134" r="7" fill="#34d399"/>
+<text x="70" y="140" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">opencv/opencv #31805</text>
+<text x="604" y="140" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Merged</text>
+<circle cx="48" cy="168" r="7" fill="#34d399"/>
+<text x="70" y="174" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">bytestrix/InfraCanvas #32</text>
+<text x="604" y="174" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Merged</text>
+<circle cx="48" cy="202" r="7" fill="#34d399"/>
+<text x="70" y="208" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">chyrp/chyrp #758</text>
+<text x="604" y="208" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Merged</text>
+<circle cx="48" cy="236" r="7" fill="#facc15"/>
+<text x="70" y="242" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">aws/cdk-blocks #2011</text>
+<text x="604" y="242" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">In review</text>
+<circle cx="48" cy="270" r="7" fill="#38bdf8"/>
+<text x="70" y="276" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">nextcloud/server #68541</text>
+<text x="604" y="276" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Approved</text>
+<circle cx="48" cy="304" r="7" fill="#facc15"/>
+<text x="70" y="310" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" fill="#c9d1d9">ephios #2006 · autosubmit-api #444</text>
+<text x="604" y="310" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">In review</text>
+</svg>
