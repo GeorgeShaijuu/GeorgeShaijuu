@@ -8,7 +8,7 @@
 <a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./github-habits.svg" alt="Recent coding habits" /></a>
 <br/>
 <a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./achievements.svg" alt="Achievements" /></a>
-<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="https://github-readme-stats.vercel.app/api?username=GeorgeShaijuu&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" /></a>
+<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./stats.svg" alt="GitHub stats" /></a>
 
 <p align="center">
   <a href="https://georgeshaiju.in"><img src="https://img.shields.io/badge/Portfolio-georgeshaiju.in-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
