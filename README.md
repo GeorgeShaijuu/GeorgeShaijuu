@@ -5,7 +5,7 @@
 <a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./iso_calender.svg?v=3" alt="Contributions calendar" /></a>
 <br/>
 <a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./issue_pr_lang.svg?v=3" alt="Issues, pull requests and languages" /></a>
-<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./github-habits.svg" alt="Recent coding habits" /></a>
+<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./github-habits.svg?v=3" alt="Recent coding habits" /></a>
 <br/>
 <a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./achievements.svg?v=3" alt="Achievements" /></a>
 <a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./stats.svg?v=3" alt="Top languages" /></a>
