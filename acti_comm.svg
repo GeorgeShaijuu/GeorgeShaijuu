@@ -10,6 +10,6 @@
 <text x="28" y="232" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#e6edf3" text-anchor="start">414 Total contributions</text>
 <text x="350" y="232" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#8b949e" text-anchor="start">92 active days</text>
 <text x="28" y="282" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#2f81f7" text-anchor="start">Community stats</text>
-<text x="28" y="316" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#8b949e" text-anchor="start">55 followers · 11 following · 23 starred</text>
+<text x="28" y="316" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#8b949e" text-anchor="start">55 followers · 23 starred repositories</text>
 <text x="28" y="350" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#8b949e" text-anchor="start">Contributing to OpenCV, AWS, Nextcloud, Chyrp…</text>
 </svg>
