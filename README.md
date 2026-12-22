@@ -1,14 +1,14 @@
-<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./header.svg" alt="George Shaiju" /></a>
-<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./repositories.svg" alt="Repositories" /></a>
+<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./header.svg?v=3" alt="George Shaiju" /></a>
+<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./repositories.svg?v=3" alt="Repositories" /></a>
 <br/>
-<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./acti_comm.svg" alt="Activity and community stats" /></a>
-<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./iso_calender.svg" alt="Contributions calendar" /></a>
+<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./acti_comm.svg?v=3" alt="Activity and community stats" /></a>
+<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./iso_calender.svg?v=3" alt="Contributions calendar" /></a>
 <br/>
-<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./issue_pr_lang.svg" alt="Issues, pull requests and languages" /></a>
+<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./issue_pr_lang.svg?v=3" alt="Issues, pull requests and languages" /></a>
 <a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./github-habits.svg" alt="Recent coding habits" /></a>
 <br/>
-<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./achievements.svg" alt="Achievements" /></a>
-<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./stats.svg" alt="Top languages" /></a>
+<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./achievements.svg?v=3" alt="Achievements" /></a>
+<a href="https://github.com/GeorgeShaijuu"><img align="center" width="49%" src="./stats.svg?v=3" alt="Top languages" /></a>
 
 <br/>
 <br/>
