@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+<rect width="640" height="400" fill="#0d1117"/>
+<text x="28" y="46" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#2f81f7" text-anchor="start">Activity</text>
+<text x="28" y="100" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#e6edf3" text-anchor="start">331 Commits (last year)</text>
+<text x="350" y="100" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#8b949e" text-anchor="start">3 Pull requests reviewed</text>
+<text x="28" y="144" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#e6edf3" text-anchor="start">43 Pull requests opened</text>
+<text x="350" y="144" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#8b949e" text-anchor="start">34 merged · 7 open</text>
+<text x="28" y="188" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#e6edf3" text-anchor="start">30 Issues opened</text>
+<text x="350" y="188" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#8b949e" text-anchor="start">16 open · 14 closed</text>
+<text x="28" y="232" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#e6edf3" text-anchor="start">414 Total contributions</text>
+<text x="350" y="232" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#8b949e" text-anchor="start">92 active days</text>
+<text x="28" y="282" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#2f81f7" text-anchor="start">Community stats</text>
+<text x="28" y="316" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#8b949e" text-anchor="start">55 followers · 11 following · 23 starred</text>
+<text x="28" y="350" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#8b949e" text-anchor="start">Contributing to OpenCV, AWS, Nextcloud, Chyrp…</text>
+</svg>

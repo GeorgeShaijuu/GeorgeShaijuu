@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+<rect width="640" height="400" fill="#0d1117"/>
+<text x="28" y="46" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#2f81f7" text-anchor="start">Recent coding habits</text>
+<text x="28" y="84" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#8b949e" text-anchor="start">Mostly pushes code late morning &amp; late night (IST)</text>
+<text x="28" y="114" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#8b949e" text-anchor="start">Peak activity around 11:30 and 03:30</text>
+<text x="28" y="144" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#8b949e" text-anchor="start">Ships in TypeScript first, Python/PHP for backends</text>
+<text x="320" y="190" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#2f81f7" text-anchor="middle">Push activity by hour (IST)</text>
+<rect x="70" y="323" width="34" height="7" rx="4" fill="#3fb950"/>
+<text x="87" y="356" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="middle">04:00</text>
+<text x="87" y="315" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">1</text>
+<rect x="158" y="232" width="34" height="98" rx="4" fill="#3fb950"/>
+<text x="175" y="356" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="middle">11:00</text>
+<text x="175" y="224" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">14</text>
+<rect x="246" y="316" width="34" height="14" rx="4" fill="#3fb950"/>
+<text x="263" y="356" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="middle">15:00</text>
+<text x="263" y="308" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">2</text>
+<rect x="334" y="309" width="34" height="21" rx="4" fill="#3fb950"/>
+<text x="351" y="356" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="middle">18:00</text>
+<text x="351" y="301" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">3</text>
+<rect x="422" y="323" width="34" height="7" rx="4" fill="#3fb950"/>
+<text x="439" y="356" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="middle">22:00</text>
+<text x="439" y="315" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">1</text>
+<rect x="510" y="316" width="34" height="14" rx="4" fill="#3fb950"/>
+<text x="527" y="356" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="middle">03:00</text>
+<text x="527" y="308" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="middle">2</text>
+</svg>
