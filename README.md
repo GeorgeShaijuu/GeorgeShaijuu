@@ -28,9 +28,9 @@
 <h2 align="center">Open Source</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Merged-3-8957e5?style=flat-square&logo=gitmerge&logoColor=white" alt="Merged" />
+  <img src="https://img.shields.io/badge/Merged-4-8957e5?style=flat-square&logo=gitmerge&logoColor=white" alt="Merged" />
   &nbsp;
-  <img src="https://img.shields.io/badge/In%20review-4-2ea043?style=flat-square&logo=gitpullrequest&logoColor=white" alt="In review" />
+  <img src="https://img.shields.io/badge/In%20review-3-2ea043?style=flat-square&logo=gitpullrequest&logoColor=white" alt="In review" />
 </p>
 
 | | Project | Fix | Stack |
@@ -38,7 +38,7 @@
 | <img height="20" src="https://skillicons.dev/icons?i=cpp" alt="C++" /> | **[opencv/opencv #31805](https://github.com/opencv/opencv/pull/31805)** | 32-bit build fix in barcode detector | Merged |
 | <img height="20" src="https://skillicons.dev/icons?i=go" alt="Go" /> | **[InfraCanvas #32](https://github.com/bytestrix/InfraCanvas/pull/32)** | Duplicate cluster entries collapsed | Merged |
 | <img height="20" src="https://skillicons.dev/icons?i=php" alt="PHP" /> | **[chyrp #758](https://github.com/chyrp/chyrp/pull/758)** | Email validation for long domain endings | Merged |
-| <img height="20" src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /> | **[aws/cdk-blocks #2011](https://github.com/aws/cdk-blocks/pull/2011)** | FileBucket restore-version constraints | In review |
+| <img height="20" src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /> | **[aws/cdk-blocks #2011](https://github.com/aws/cdk-blocks/pull/2011)** | FileBucket restore-version constraints | Merged |
 | <img height="20" src="https://skillicons.dev/icons?i=php" alt="PHP" /> | **[nextcloud/server #68541](https://github.com/nextcloud/server/pull/68541)** | Deleted-user notification cleanup | Approved |
 | <img height="20" src="https://skillicons.dev/icons?i=py" alt="Python" /> | **[ephios #2006](https://github.com/ephios-dev/ephios/pull/2006)** | Pronouns field on user profile | In review |
 | <img height="20" src="https://skillicons.dev/icons?i=py" alt="Python" /> | **[autosubmit-api #444](https://github.com/BSC-ES/autosubmit-api/pull/444)** | Unused logger declarations removed | In review |
